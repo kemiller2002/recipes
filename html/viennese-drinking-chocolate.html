@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viennese Drinking Chocolate with Chantilly Cream</title>
+  <link rel="stylesheet" href="recipe.css" />
+  <link rel="stylesheet" href="print.css" />
+</head>
+<body>
+  <main class="recipe-print-page">
+    <div class="screen-toolbar">
+      <a class="screen-toolbar__link" href="index.html">Back to recipes</a>
+      <button class="screen-toolbar__button" type="button" data-print-recipe>Print</button>
+    </div>
+
+    <article class="entry-sheet">
+      <header class="fair-header">
+        <h1>Viennese Drinking Chocolate with Chantilly Cream</h1>
+        <p class="recipe-summary">Silky, drinkable hot chocolate enriched with egg yolks, dark and milk chocolate, and finished with lightly sweetened vanilla Chantilly cream.</p>
+        <dl class="recipe-meta"><div><dt>Servings</dt><dd>6</dd></div>
+<div><dt>Yield</dt><dd>mugs</dd></div>
+<div><dt>Prep</dt><dd>10 minutes</dd></div>
+<div><dt>Cook</dt><dd>10 minutes</dd></div>
+<div><dt>Total</dt><dd>20 minutes</dd></div>
+<div><dt>Difficulty</dt><dd>intermediate</dd></div></dl>
+      </header>
+
+      <section class="recipe-body">
+<h1>Viennese Drinking Chocolate with Chantilly Cream</h1>
+<p>A Viennese-inspired drinking chocolate designed for six people to enjoy as a beverage rather than a spoonable dessert. Egg yolks provide body and emulsification without cornstarch. A blend of dark and milk chocolate balances intensity and sweetness, and the vanilla is reserved for the Chantilly cream.</p>
+<h2>Ingredients</h2>
+<h3>Drinking Chocolate</h3>
+<ul>
+  <li><span class="amount">5 1/2 cups</span> <span class="item">whole milk</span></li>
+  <li><span class="amount">1/2 cup</span> <span class="item">heavy cream</span></li>
+  <li><span class="amount">8 oz</span> <span class="item">70% dark chocolate, finely chopped</span></li>
+  <li><span class="amount">4 oz</span> <span class="item">40–45% milk chocolate, finely chopped</span></li>
+  <li><span class="amount">4</span> <span class="item">large egg yolks</span></li>
+  <li><span class="amount">2 Tbsp</span> <span class="item">Dutch-process cocoa powder</span></li>
+  <li><span class="amount">1–2 Tbsp</span> <span class="item">granulated sugar, to taste (start with 1 Tbsp)</span></li>
+  <li><span class="amount">1/4 tsp</span> <span class="item">fine sea salt</span></li>
+</ul>
+<h3>Chantilly Cream</h3>
+<ul>
+  <li><span class="amount">1 cup</span> <span class="item">cold heavy whipping cream</span></li>
+  <li><span class="amount">1 Tbsp</span> <span class="item">powdered sugar</span></li>
+  <li><span class="amount">1/4 tsp</span> <span class="item">pure vanilla extract</span></li>
+</ul>
+<h2>Directions</h2>
+<ol>
+  <li>Chill the bowl and whisk for the Chantilly. Whip the cold cream until it begins to thicken, add the powdered sugar and vanilla, and continue whipping to soft peaks. Refrigerate until serving.</li>
+  <li><span class="verb">Place</span> both finely chopped chocolates in a heatproof bowl.</li>
+  <li>Whisk the cocoa powder with 1/2 cup of the cold milk until smooth.</li>
+  <li>Combine the remaining milk, 1/2 cup heavy cream, cocoa slurry and salt in a heavy-bottomed saucepan. Heat to approximately 165°F, stirring frequently.</li>
+  <li>Separately whisk the yolks with 1 Tbsp granulated sugar.</li>
+  <li>Slowly whisk about 1 cup of hot milk mixture into the yolks to temper them.</li>
+  <li>Return the tempered mixture to the saucepan. Cook over low heat, stirring constantly and scraping the bottom, until it reaches 170–175°F. Do not boil. The egg mixture must reach at least 160°F.</li>
+  <li>Pour the hot mixture over the chopped chocolate, allow to stand for 1 minute, and whisk until smooth.</li>
+  <li>If available, use an immersion blender for 15–20 seconds with the blade submerged to emulsify without incorporating excessive air.</li>
+  <li><span class="verb">Taste</span> and adjust sweetness with the remaining sugar if needed. If thicker than desired, whisk in a little warm whole milk.</li>
+  <li>Divide among six warmed mugs and top each with a spoonful of cold, softly whipped Chantilly cream. Serve immediately.</li>
+</ol>
+<h2>Technical Notes</h2>
+<ul>
+  <li>No cornstarch. Four yolks enrich six cups of dairy without producing a full custard.</li>
+  <li>Do not wait for the milk-and-yolk base to become as thick as crème anglaise; this relatively low yolk concentration is intentional, and the chocolate supplies additional body.</li>
+  <li>Keep vanilla exclusively in the Chantilly. Do not add espresso, cinnamon or other flavorings to the chocolate base.</li>
+  <li>The contrast between hot chocolate and cold, lightly sweetened cream is intentional.</li>
+  <li>For reheating, refrigerate leftovers promptly and reheat gently while stirring; avoid boiling. Add a splash of milk if needed.</li>
+  <li>This is an original, untested formulation agreed upon December 6, 2026, inspired by Viennese drinking chocolate rather than a documented historical reproduction. Adjust sweetness and consistency to taste.</li>
+</ul>
+      </section>
+    </article>
+  </main>
+
+  <script src="print-fit.js"></script>
+  <script>
+    (function () {
+      const button = document.querySelector("[data-print-recipe]");
+      if (!button) return;
+
+      button.addEventListener("click", () => {
+        if (typeof fitAllSheets === "function") {
+          fitAllSheets();
+        }
+        window.print();
+      });
+    })();
+  </script>
+</body>
+</html>
